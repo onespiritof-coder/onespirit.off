@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Palavra One Spirit</title>
+  <style>
+    body {
+      background-color: #ffffff;
+      color: #111111;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      height: 100vh;
+      margin: 0;
+      padding: 0 20px;
+    }
+    h1 {
+      font-family: 'Anton', sans-serif;
+      font-size: 2.2rem;
+      margin-bottom: 0.3em;
+    }
+    .logo {
+      font-family: 'Anton', sans-serif;
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+    .verse {
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+    }
+    .reference {
+      font-size: 0.9rem;
+      margin-bottom: 25px;
+      color: #555;
+    }
+    .message {
+      font-size: 1rem;
+      margin-bottom: 25px;
+    }
+    .handle {
+      font-size: 0.9rem;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <div class="logo">One Spirit 🕊️</div>
+  <div id="verse" class="verse"></div>
+  <div id="reference" class="reference"></div>
+  <div id="message" class="message"></div>
+  <div class="handle">@onespirit.of</div>
+
+  <script>
+    const verses = [
+      {
+        verse: "“O Senhor é o meu pastor, nada me faltará.”",
+        reference: "Salmo 23:1",
+        message: "🕊️ Deus tem cuidado de você. Permaneça firme."
+      },
+      {
+        verse: "“Confia no Senhor de todo o teu coração.”",
+        reference: "Provérbios 3:5",
+        message: "🕊️ Ele sabe o caminho, mesmo quando você não vê o fim."
+      },
+      {
+        verse: "“Bem-aventurados os que choram, porque serão consolados.”",
+        reference: "Mateus 5:4",
+        message: "🕊️ Deus não ignora tuas lágrimas — Ele as transforma em força."
+      },
+      {
+        verse: "“Se confessarmos os nossos pecados, Ele é fiel e justo para nos perdoar.”",
+        reference: "1 João 1:9",
+        message: "🕊️ O arrependimento abre espaço para o recomeço."
+      },
+      {
+        verse: "“Tudo posso naquele que me fortalece.”",
+        reference: "Filipenses 4:13",
+        message: "🕊️ A força que você precisa vem do alto."
+      },
+      {
+        verse: "“Buscai primeiro o Reino de Deus e a Sua justiça.”",
+        reference: "Mateus 6:33",
+        message: "🕊️ Quando Deus é o centro, o resto se encaixa."
+      },
+      {
+        verse: "“O choro pode durar uma noite, mas a alegria vem pela manhã.”",
+        reference: "Salmo 30:5",
+        message: "🕊️ Espere um pouco mais — o amanhecer está chegando."
+      }
+    ];
+
+    const random = verses[Math.floor(Math.random() * verses.length)];
+    document.getElementById("verse").textContent = random.verse;
+    document.getElementById("reference").textContent = "— " + random.reference;
+    document.getElementById("message").textContent = random.message;
+  </script>
+</body>
+</html>
